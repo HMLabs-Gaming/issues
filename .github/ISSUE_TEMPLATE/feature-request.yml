@@ -11,9 +11,11 @@ body:
       description: "Which project should this feature request apply to?"
       options:
         - "Attribute PvP Helper Reforged"
+        - "Better Ping Display Reforged"
         - "HM Basic Play"
         - "HM Life+"
         - "HMT Pack"
+        - "HM Scoreboard Toggle"
         - "HMTAPI"
         - "HMTSync"
         - "JS Combat Pro"
